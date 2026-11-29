@@ -172,6 +172,7 @@
       border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow);
     }
     .posts { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .post-list { max-width: 46rem; margin-left: auto; margin-right: auto; }
     article.post .date {
       color: var(--blue-800); font-weight: 700; font-size: 0.95rem; margin-bottom: 4px;
     }
@@ -214,7 +215,7 @@
 
   <main id="main">
     <!-- ===== 記事一覧（新しい記事から順） ===== -->
-    <section aria-label="記事一覧">
+    <section class="post-list" aria-label="記事一覧">
       <h2>記事一覧</h2>
       <div class="posts">
         <article class="card post">
